@@ -65,7 +65,7 @@
             </div>
 
             <div class="full-width">
-                <label>TST (responsável pela selagem)</label>
+                <label>Responsável pela selagem do veículo</label>
                 <input type="text" id="tst" value="Jean Soares" readonly>
             </div>
 
@@ -343,29 +343,29 @@
         t += `${dataHora}\n${sep}\n`;
 
         t += `👨‍✈️ *CONDUTOR*\n`;
-        t += `*Nome:* ${$('condutor').value}\n`;
-        t += `🦺 *TST:* ${$('tst').value}\n${sep}\n`;
+        t += `Nome: ${$('condutor').value}\n`;
+        t += `Téc responsável: ${$('tst').value}\n${sep}\n`;
 
         t += `📄 *LICENCIAMENTO*\n`;
-        t += `*Vencimento:* ${$('licenciamento').value}\n`;
-        t += `*Status:* ${$('calc_lic').innerText}\n${sep}\n`;
+        t += `Vencimento: ${$('licenciamento').value}\n`;
+        t += `Status: ${$('calc_lic').innerText}\n${sep}\n`;
 
         t += `🛣️ *QUILOMETRAGEM*\n`;
-        t += `*KM Atual:* ${$('km_atual').value} km\n${sep}\n`;
+        t += `KM Atual: ${$('km_atual').value} km\n${sep}\n`;
 
         t += `🛢️ *ÓLEO*\n`;
-        t += `*Última troca:* ${$('data_troca').value}\n`;
-        t += `*Próx. troca:* ${$('prox_oleo').value} km\n`;
-        t += `*Status:* ${$('calc_oleo').innerText}\n${sep}\n`;
+        t += `Última troca: ${$('data_troca').value}\n`;
+        t += `Próx. troca: ${$('prox_oleo').value} km\n`;
+        t += `Status: ${$('calc_oleo').innerText}\n${sep}\n`;
 
         t += `🔖 *SELO*\n`;
-        t += `*Cor:* ${cores[cor.toUpperCase()] || '⚪'} ${cor}\n`;
-        t += `*Vencimento:* ${$('val_selo').value}\n`;
-        t += `*Status:* ${$('calc_selo').innerText}\n${sep}\n`;
+        t += `Cor: ${cores[cor.toUpperCase()] || '⚪'} ${cor}\n`;
+        t += `Vencimento: ${$('val_selo').value}\n`;
+        t += `Status: ${$('calc_selo').innerText}\n${sep}\n`;
 
         t += `🧯 *EXTINTOR*\n`;
-        t += `*Validade:* ${$('val_extintor').value}\n`;
-        t += `*Status:* ${$('calc_ext').innerText}`;
+        t += `Validade: ${$('val_extintor').value}\n`;
+        t += `Status: ${$('calc_ext').innerText}`;
         return t;
     }
 
